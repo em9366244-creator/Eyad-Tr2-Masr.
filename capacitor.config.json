@@ -1,0 +1,8 @@
+{
+  "appId": "com.eyad.tr2masr",
+  "appName": "Eyad - طرق مصر",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
